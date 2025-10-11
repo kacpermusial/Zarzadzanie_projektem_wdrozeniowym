@@ -1,22 +1,16 @@
 ---
-name: Zgłoszenie nowej funkconalności
-about: 
-title: "[ENHANCEMENT] krótki opis"
+name: Propozycja funkcji
+about: Zaproponuj nową funkcjonalność lub usprawnienie
+title: "[FEATURE] krótki opis"
 labels: enhancement
 assignees: ""
 ---
 
-**Opis funkcjonalności**
-Krótko opisz na czym polega nowa funkcjonalność
+**Opis FUNKCJI**
+Opisz jaka funkcja powinna zostać dodana i dlaczego.
 
-**Uzasadnienie**
-Opisz, jakie korzyści przyniesie ta funkcjonalność
+**Przykład użycia**
+Jak użytkownik skorzysta z tej funkcji?
 
-**Propozycja rozwiązania**
-Opisz,jak taka funkcjonalność mogłaby działać
-
-**Zrzuty ekranu**
-Jeśli to możliwe, dodaj zrzuty ekranu
-
-**Dodatkowe informacje**
-Dodaj cokolwiek, co może pomóc w rozwiązaniu problemu.
+**Dodatkowe uwagi**
+Dodaj wszystkie pomysły.
