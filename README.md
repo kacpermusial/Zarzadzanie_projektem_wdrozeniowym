@@ -1,4 +1,4 @@
-#PRZEWODNIK PO STOLICACH EUROPY
+# PRZEWODNIK PO STOLICACH EUROPY
 Witaj na stornie, na której znajdziesz informacje o europejskich stolicach.
 Przewodnik dostępny jest na [stronie](https://kacpermusial.github.io/Zarzadzanie_projektem_wdrozeniowym/)
 
@@ -7,5 +7,7 @@ Przewodnik dostępny jest na [stronie](https://kacpermusial.github.io/Zarzadzani
 - [Autorzy](#autorzy)
 
 
-Technologie
+# Technologie
 -html, css, jaascript, git, github
+
+Chcesz pomóc? Zobacz zasady dotyczące współpracy w [CONTRIBUTING.md](CONTRIBUTING.md).
